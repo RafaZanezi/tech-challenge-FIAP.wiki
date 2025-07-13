@@ -25,8 +25,8 @@ Dentro do sistema existem dois tipos de papéis:
 * O _administrador_ do sistema deve conseguir remover serviços sempre que necessário; 
 
 ## CRUD de peças e insumos, com controle de estoque
-* O _administrador_ do sistema deve conseguir cadastrar peças e insumos bem como a quantidade deles;
-* O _administrador_ do sistema deve conseguir alterar os dados e quantidade de peças e insumos sempre que necessário;
+* O _administrador_ do sistema deve conseguir cadastrar peças e insumos bem como a quantidade deles e seus respectivos preços unitários;
+* O _administrador_ do sistema deve conseguir alterar os dados de peças e insumos sempre que necessário;
 * O _administrador_ do sistema deve conseguir listar todas as peças e insumos cadastrados sempre que necessário;
 * O _administrador_ do sistema deve conseguir remover peças e insumos sempre que necessário;
 
